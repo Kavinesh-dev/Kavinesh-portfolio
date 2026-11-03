@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavinesh | Portfolio</title>
+  <meta name="description" content="Kavinesh - Freelancer, Developer, IoT Builder & Electronics Enthusiast">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <canvas id="particles"></canvas>
+
+  >
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="nav-logo">Port<span>folio</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="kavinesh-resume.pdf" download="Kavinesh-Resume.pdf" class="btn-cv">Download CV 🔥</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+   
+    <div class="mobile-drawer" id="drawer">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="kavinesh-resume.pdf" download="Kavinesh-Resume.pdf" class="btn-cv mobile-cv">Download CV 🔥</a>
+    </div>
+    <div class="drawer-overlay" id="overlay"></div>
+
+   
+    <section id="home" class="hero">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="grid-overlay"></div>
+
+      <div class="hero-inner">
+        <div class="hero-photo-wrap">
+          <div class="photo-ring"></div>
+          <div class="photo-ring ring2"></div>
+          <img src="kavinesh.jpg" alt="Kavinesh" class="hero-photo">
+        </div>
+
+        <div class="hero-content">
+          <span class="hero-greeting">Hello, I'm</span>
+          <h1 class="hero-name">KAVINESH</h1>
+
+          <div class="hero-role-line">
+            <span class="role-prefix">And I'm a&nbsp;</span>
+            <span class="role-tag" id="role">Freelancer</span>
+          </div>
+
+          <p class="hero-bio">
+            A tech-enthusiastic student passionate about IoT, AI, and cybersecurity.
+            I love building cool projects — experimenting with electronics, coding,
+            and creative problem-solving that blends with real-world impact.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary">Contact Me</a>
+            <a href="mailto:kavineshroy378@gmail.com?subject=Job%20Inquiry" class="btn-outline">Hire Me ⚡</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="about" class="about">
+      <div class="about-inner">
+        <div class="about-photo-col">
+          <div class="about-img-wrap">
+            <img src="kavinesh.jpg" alt="Kavinesh">
+            <div class="about-badge">
+              <span class="badge-icon">⚡</span>
+              <span>Available for work</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <h2 class="about-heading">About Me</h2>
+          <h3 class="section-title">
+            Crafting tech with <span class="gradient-text">passion</span>
+          </h3>
+          <p class="about-desc">
+            I'm Kavin, a motivated college student with a strong interest in technology,
+            IoT, and electronics. I enjoy learning and applying technical concepts by
+            building practical, real-world projects that enhance my problem-solving skills.
+
+            I have hands-on experience with Arduino, ESP32, embedded systems, and
+            web development. Through self-learning and project-based practice, I've
+            developed a solid foundation in both hardware and software domains.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="projects">
+      <div class="projects-inner">
+
+        <div class="section-header">
+          <span class="section-tag">PORTFOLIO / SELECTED WORK</span>
+          <h2 class="section-title">
+            Featured <span class="gradient-text">Projects.</span>
+          </h2>
+          <p class="section-description">Turning ideas into intelligent digital solutions.</p>
+        </div>
+
+        <div class="project-carousel">
+
+          <div class="carousel-top">
+            <span>EXPLORE MY WORK</span>
+            <span id="project-count">01 / 05</span>
+          </div>
+
+          
+          <div class="carousel-card" id="project-card" style="--accent: #ff4d8d">
+            <div class="project-info">
+              <div class="project-icon" id="project-icon">🏥</div>
+              <span class="project-label">FEATURED PROJECT</span>
+              <h3 id="project-title">AAGIS</h3>
+              <h4 id="project-subtitle">AI-Powered Health Monitoring</h4>
+              <p id="project-desc">An intelligent health monitoring system that tracks vital signs, detects abnormal heart conditions, and provides emergency SOS alerts with location integration.</p>
+              <div class="project-tags" id="project-tags">
+                <span>Flutter</span><span>Firebase</span><span>ESP32</span><span>IoT</span><span>AI</span>
+              </div>
+            </div>
+
+            <div class="project-visual">
+              <div class="visual-circle">
+                <span id="project-visual-icon">🏥</span>
+                <div class="circle-ring ring-one"></div>
+                <div class="circle-ring ring-two"></div>
+              </div>
+              <span class="visual-number" id="project-number">01</span>
+            </div>
+          </div>
+
+          <div class="carousel-bottom">
+            <div class="carousel-indicators" id="indicators"></div>
+
+            <div class="carousel-controls">
+              <button id="prev-btn" aria-label="Previous project">←</button>
+              <button id="next-btn" aria-label="Next project">→</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="contact-sub">
+            Have a project in mind? Want to collaborate or just say hi?
+            My inbox is always open!
+          </p>
+
+          <div class="contact-info">
+            <a href="mailto:kavineshroy378@gmail.com" class="info-item">
+              <span class="info-icon">📧</span>
+              <span>kavineshroy378@gmail.com</span>
+            </a>
+            <a href="https://github.com/KAVINESH378" target="_blank" rel="noreferrer" class="info-item">
+              <span class="info-icon">💻</span>
+              <span>github.com/KAVINESH378</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Kavin" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="kavin@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Kavinesh, I'd love to work with you on..." required></textarea>
+          </div>
+
+          <button type="submit" class="send-btn" id="send-btn">Send Message →</button>
+        </form>
+      </div>
+    </section>
+
+   
+    <footer class="footer">
+      <div class="footer-line"></div>
+      <div class="footer-inner">
+        <p class="footer-copy">© 2026 Kavinesh. Crafted with ❤️</p>
+        <div class="footer-socials">
+          <a href="https://github.com/KAVINESH378" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.238 1.84 1.238 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.31.468-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .322.216.694.825.576C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/its._.me._.kavix" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
